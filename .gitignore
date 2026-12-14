@@ -1,0 +1,12 @@
+# Maven build output
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Other IDE / OS files
+.vscode/
+out/
+.DS_Store
+*.log
